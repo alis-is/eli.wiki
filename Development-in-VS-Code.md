@@ -9,6 +9,21 @@ To get autocomplete for eli std library you have to:
     ...,
     "Lua.workspace.library": [
         "$HOME/lua/meta-definitions/eli"
-    ]
+    ],
+    "Lua.diagnostics.globals": [
+        "cli",
+        "env",
+        "fs",
+        "hash",
+        "Logger",
+        "lz",
+        "net",
+        "path",
+        "proc",
+        "tar",
+        "util",
+        "ver",
+        "zip"
+    ],
 ```
 7. From now on you should get hints and autocomplete for eli stdlib functions in this project/workspace.
